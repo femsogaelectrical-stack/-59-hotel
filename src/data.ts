@@ -6,7 +6,7 @@ export const ROOMS: Room[] = [
     name: "Classic Deluxe",
     description: "Our signature blend of modern comfort and pristine styling. Large windows fill the high-exposure layout with natural light, perfect for couples or solo travelers.",
     priceNgn: 35000,
-    image: "/src/assets/images/deluxe_room_1779405227914.png",
+    image: "/images/deluxe_room_1779405227914.png",
     size: "32 m²",
     bedType: "1 Queen Bed",
     maxGuests: 2,
@@ -26,7 +26,7 @@ export const ROOMS: Room[] = [
     name: "Executive Suite",
     description: "Thoughtfully configured with extra lounge area, a dedicated modern workspace desk, and premium amenities. Sleek lines and deep comfortable furnishings offer ultimate privacy.",
     priceNgn: 55000,
-    image: "/src/assets/images/executive_suite_1779405245125.png",
+    image: "/images/executive_suite_1779405245125.png",
     size: "48 m²",
     bedType: "1 King Bed",
     maxGuests: 2,
@@ -47,7 +47,7 @@ export const ROOMS: Room[] = [
     name: "Royal Penthouse",
     description: "The crown jewel of 59 Hotel. Experience panoramic views, massive living spaces, elite structural finishes, and absolute refined comfort designed for distinguished guests.",
     priceNgn: 95000,
-    image: "/src/assets/images/hotel_exterior_1779405194561.png", // Using the gorgeous hotel exterior image or a premium placeholder
+    image: "/images/hotel_exterior_1779405194561.png", // Using the gorgeous hotel exterior image or a premium placeholder
     size: "75 m²",
     bedType: "1 Premium Royal Bed",
     maxGuests: 4,

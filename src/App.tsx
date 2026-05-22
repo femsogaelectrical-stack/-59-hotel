@@ -233,7 +233,7 @@ export default function App() {
             <div className="lg:col-span-6 relative">
               <div className="relative overflow-hidden rounded-none shadow-md aspect-16/11 bg-stone-100 border border-stone-200 p-2 bg-white">
                 <img
-                  src="/src/assets/images/hotel_exterior_1779405194561.png"
+                  src="/images/hotel_exterior_1779405194561.png"
                   alt="Premium Luxury 59 Hotel Ode Remo Exterior"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transform duration-700 transition-all opacity-95 hover:opacity-100"
@@ -344,7 +344,7 @@ export default function App() {
               <div className="relative group overflow-hidden rounded-none border border-stone-200 p-2 bg-white shadow-xs">
                 <div className="relative aspect-16/10 overflow-hidden">
                   <img
-                    src="/src/assets/images/pool_lounge_1779405211822.png"
+                    src="/images/pool_lounge_1779405211822.png"
                     alt="59 Hotel Swimming Pool Deck & Lounge Cabana"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transform duration-700 transition-all opacity-95 group-hover:opacity-100 group-hover:scale-101"
