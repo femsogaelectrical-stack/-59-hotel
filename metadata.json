@@ -1,0 +1,6 @@
+{
+  "name": "59 Hotel",
+  "description": "A website for 59 Hotel in Ode-Remo, Ogun State, featuring luxurious room bookings, pool reservations, elegant dining, and a premium poolside lounge experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

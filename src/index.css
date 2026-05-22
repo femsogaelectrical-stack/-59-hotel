@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..850&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Base style resets to match Editorial Aesthetic */
+body {
+  background-color: #faf9f5;
+  color: #1c1917;
+}
+
+/* Custom fine line utilities for editorial layout */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.editorial-border-bottom {
+  border-bottom: 1px solid #e7e5e4;
+}
+
+.editorial-border-top {
+  border-top: 1px solid #e7e5e4;
+}
+
+.editorial-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
